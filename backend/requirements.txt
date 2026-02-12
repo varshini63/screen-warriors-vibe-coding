@@ -1,0 +1,8 @@
+Flask==3.1.0
+Flask-CORS==5.0.0
+Flask-SocketIO==5.4.1
+python-socketio==5.11.4
+watchdog==6.0.0
+scikit-learn==1.5.2
+numpy==1.26.4
+PyPDF2==3.0.1
