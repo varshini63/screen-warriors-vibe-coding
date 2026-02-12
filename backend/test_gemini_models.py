@@ -6,7 +6,7 @@ Tests ALL possible model names and API methods
 from google import genai
 import google.generativeai as genai_alt
 
-API_KEY = "AIzaSyCPAoedCa7dFInzuV4Qg4fFHzpYUdKSWDo"
+API_KEY = "Your_API_Key"
 
 # Comprehensive list of all possible Gemini models
 models_to_test = [
