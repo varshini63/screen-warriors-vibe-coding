@@ -1,4 +1,4 @@
-# SEFS - Semantic Entropy File System
+#PS-3 SEFS - Semantic Entropy File System
 
 An AI-powered intelligent file manager that automatically organizes files based on their semantic content using Machine Learning.
 
